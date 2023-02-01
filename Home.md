@@ -1,1 +1,3 @@
-Welcome to the dsHelpersSophia wiki!
+This package provides a series of helper functions intended to make it easier to work with the SOPHIA federated database. The goal is to lower the barrier of entry by (1) having the user install a single package that in turn makes sure that all other required packages are installed, and (2) providing functions for easy access to the federated database and its resources.
+
+The SOPHIA federated database is built and maintained by [Vital-IT](https://www.sib.swiss/vital-it) at the Swiss Institute of Bioinformatics, and is based around [DataSHIELD](https://www.datashield.org/) and [Opal](https://www.obiba.org/pages/products/opal/). More information about the SOPHIA project itself is available [here](https://www.imi.europa.eu/projects-results/project-factsheets/sophia) and [here](https://imisophia.eu/).
